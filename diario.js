@@ -91,7 +91,7 @@ function openSheet(t, h, fn) { ensureSheet(); sT.textContent = t; sB.innerHTML =
 function closeSheet() { if (sheet) sheet.classList.remove('on'); }
 
 /* ---------- revistas de GitHub ---------- */
-var CARPETA = 'revistas';
+var CARPETA = 'diarios';
 var USER = location.hostname.split('.')[0];
 var seg = location.pathname.split('/')[1] || '';
 var REPO = !seg || /\.html$/.test(seg) || seg === CARPETA ? location.hostname : seg;
