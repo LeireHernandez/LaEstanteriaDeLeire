@@ -93,7 +93,7 @@ function closeSheet() { if (sheet) sheet.classList.remove('on'); }
 /* ---------- revistas de GitHub ---------- */
 var CARPETA = 'diarios';
 /* Si la web NO está en github.io, rellena estas dos líneas con tu usuario y tu repositorio */
-var GH_USER = '', GH_REPO = '';
+var GH_USER = 'LeireHernandez', GH_REPO = 'LaEstanteriaDeLeire';
 var USER = GH_USER || location.hostname.split('.')[0];
 var seg = location.pathname.split('/')[1] || '';
 var REPO = GH_REPO || (!seg || /\.html$/.test(seg) || seg === CARPETA ? location.hostname : seg);
